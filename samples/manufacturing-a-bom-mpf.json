@@ -1,0 +1,112 @@
+{
+  "id": "manufacturing_bom",
+  "name": "US Manufacturer — BOM Yield & MPF Exclusion (§1313(a))",
+  "summary": "US robotics & medical assembly manufacturer incorporating imported brushless motors and lithium-ion battery cells into exported finished units. Applies BOM consumption multipliers (2 motors & 4 cells per unit), excludes MPF (0%) under 19 CFR 190.3(a), and flags ineligible AD/CVD & Sec 232 charges.",
+  "config": {
+    "claimantName": "Midwest Precision Robotics Inc.",
+    "importerOfRecordNumber": "36-7741290-00",
+    "drawbackType": "1313a",
+    "filingDate": "2026-12-01",
+    "usmcaRestrictionEnabled": true
+  },
+  "imports": [
+    {
+      "id": "mf-imp-1",
+      "entryNumber": "K92-3019482-5",
+      "lineNumber": 1,
+      "importDate": "2023-08-15",
+      "htsCode": "8501.31.4000",
+      "skuOrLotId": "COMP-BLDC-24V",
+      "description": "24V Brushless DC Servo Motor Subassembly",
+      "originCountry": "CN",
+      "qtyImported": 4000,
+      "unitValueCents": 4200,
+      "mfnDutyPaidCents": 672000,
+      "sec301DutyPaidCents": 4200000,
+      "mpfPaidCents": 58195,
+      "sec232DutyPaidCents": 0,
+      "adCvdDutyPaidCents": 0
+    },
+    {
+      "id": "mf-imp-2",
+      "entryNumber": "K92-4180299-1",
+      "lineNumber": 1,
+      "importDate": "2024-04-02",
+      "htsCode": "8507.60.0020",
+      "skuOrLotId": "COMP-LFP-CELL",
+      "description": "Lithium Iron Phosphate High-Drain Power Cell",
+      "originCountry": "CN",
+      "qtyImported": 10000,
+      "unitValueCents": 1100,
+      "mfnDutyPaidCents": 374000,
+      "sec301DutyPaidCents": 2750000,
+      "mpfPaidCents": 38104,
+      "sec232DutyPaidCents": 0,
+      "adCvdDutyPaidCents": 0
+    },
+    {
+      "id": "mf-imp-3",
+      "entryNumber": "K92-5109244-8",
+      "lineNumber": 3,
+      "importDate": "2024-11-18",
+      "htsCode": "7604.29.3060",
+      "skuOrLotId": "COMP-ALUM-CHASSIS",
+      "description": "Extruded Aluminum Chassis Rail (Subject to AD/CVD & Sec 232)",
+      "originCountry": "CN",
+      "qtyImported": 2000,
+      "unitValueCents": 1800,
+      "mfnDutyPaidCents": 180000,
+      "sec301DutyPaidCents": 900000,
+      "mpfPaidCents": 12470,
+      "sec232DutyPaidCents": 360000,
+      "adCvdDutyPaidCents": 1440000
+    }
+  ],
+  "exports": [
+    {
+      "id": "mf-exp-1",
+      "aesItn": "X20260211663201",
+      "bolNumber": "LHCG-4401928",
+      "exportDate": "2026-02-11",
+      "htsCode": "8479.50.0000",
+      "skuOrLotId": "COMP-BLDC-24V",
+      "description": "Finished Autonomous Surgical Cart (2x Motors per Unit)",
+      "destCountry": "DE",
+      "qtyExported": 1400,
+      "exportUnitValueCents": 145000,
+      "foreignDutyPaidCents": 0,
+      "usmcaSameConditionUnused": false,
+      "bomUnitsPerExportUnit": 2
+    },
+    {
+      "id": "mf-exp-2",
+      "aesItn": "X20260509884120",
+      "bolNumber": "ANA-9920144",
+      "exportDate": "2026-05-09",
+      "htsCode": "8479.50.0000",
+      "skuOrLotId": "COMP-LFP-CELL",
+      "description": "Finished Autonomous Surgical Cart (4x Cells per Unit)",
+      "destCountry": "JP",
+      "qtyExported": 1400,
+      "exportUnitValueCents": 145000,
+      "foreignDutyPaidCents": 0,
+      "usmcaSameConditionUnused": false,
+      "bomUnitsPerExportUnit": 4
+    },
+    {
+      "id": "mf-exp-3",
+      "aesItn": "X20260801223109",
+      "bolNumber": "BAW-7741290",
+      "exportDate": "2026-08-01",
+      "htsCode": "8479.50.0000",
+      "skuOrLotId": "COMP-ALUM-CHASSIS",
+      "description": "Finished Autonomous Surgical Cart (1x Chassis per Unit)",
+      "destCountry": "GB",
+      "qtyExported": 1400,
+      "exportUnitValueCents": 145000,
+      "foreignDutyPaidCents": 0,
+      "usmcaSameConditionUnused": false,
+      "bomUnitsPerExportUnit": 1
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "usmca_crossborder",
+  "name": "Cross-Border USMCA Mexico / Canada Export (19 CFR 182.44)",
+  "summary": "Demonstrates USMCA 19 CFR 182.44 drawback caps on exports to Mexico (MX) and Canada (CA): a duty-free USMCA export caps US drawback to $0.00, a dutiable Mexican import caps refund at MX duty paid, while switching to §1313(j)(1) Same-Condition Unused (19 CFR 182.45) unlocks full 99%.",
+  "config": {
+    "claimantName": "BorderBridge Industrial Supply Inc.",
+    "importerOfRecordNumber": "74-9012481-00",
+    "drawbackType": "1313j2",
+    "filingDate": "2026-12-01",
+    "usmcaRestrictionEnabled": true
+  },
+  "imports": [
+    {
+      "id": "us-imp-1",
+      "entryNumber": "M41-2290811-2",
+      "lineNumber": 1,
+      "importDate": "2024-02-14",
+      "htsCode": "8481.80.9050",
+      "skuOrLotId": "VALVE-HYD-300",
+      "description": "Hydraulic Control Valve Assembly",
+      "originCountry": "CN",
+      "qtyImported": 1200,
+      "unitValueCents": 12500,
+      "mfnDutyPaidCents": 300000,
+      "sec301DutyPaidCents": 3750000,
+      "mpfPaidCents": 51960,
+      "sec232DutyPaidCents": 0,
+      "adCvdDutyPaidCents": 0
+    },
+    {
+      "id": "us-imp-2",
+      "entryNumber": "M41-3349102-9",
+      "lineNumber": 1,
+      "importDate": "2024-07-10",
+      "htsCode": "8537.10.9170",
+      "skuOrLotId": "PLC-CTRL-8X",
+      "description": "Programmable Industrial Relay Panel",
+      "originCountry": "CN",
+      "qtyImported": 600,
+      "unitValueCents": 21000,
+      "mfnDutyPaidCents": 340200,
+      "sec301DutyPaidCents": 3150000,
+      "mpfPaidCents": 43646,
+      "sec232DutyPaidCents": 0,
+      "adCvdDutyPaidCents": 0
+    }
+  ],
+  "exports": [
+    {
+      "id": "us-exp-1",
+      "aesItn": "X20251218440219",
+      "bolNumber": "LAREDO-TRK-901",
+      "exportDate": "2025-12-18",
+      "htsCode": "8481.80.9050",
+      "skuOrLotId": "VALVE-HYD-300",
+      "description": "Hydraulic Control Valves -> Monterrey, Mexico (5% MX Duty Paid)",
+      "destCountry": "MX",
+      "qtyExported": 500,
+      "exportUnitValueCents": 13000,
+      "foreignDutyPaidCents": 325000,
+      "usmcaSameConditionUnused": true,
+      "bomUnitsPerExportUnit": 1
+    },
+    {
+      "id": "us-exp-2",
+      "aesItn": "X20260405772190",
+      "bolNumber": "DETROIT-CN-441",
+      "exportDate": "2026-04-05",
+      "htsCode": "8481.80.9050",
+      "skuOrLotId": "VALVE-HYD-300",
+      "description": "Hydraulic Control Valves -> Ontario, Canada (0% USMCA Duty-Free)",
+      "destCountry": "CA",
+      "qtyExported": 400,
+      "exportUnitValueCents": 13000,
+      "foreignDutyPaidCents": 0,
+      "usmcaSameConditionUnused": false,
+      "bomUnitsPerExportUnit": 1
+    },
+    {
+      "id": "us-exp-3",
+      "aesItn": "X20260622990188",
+      "bolNumber": "MAEU-7740112",
+      "exportDate": "2026-06-22",
+      "htsCode": "8537.10.9170",
+      "skuOrLotId": "PLC-CTRL-8X",
+      "description": "Programmable Relay Panels -> Chile (Non-USMCA Full 99%)",
+      "destCountry": "CL",
+      "qtyExported": 450,
+      "exportUnitValueCents": 22500,
+      "foreignDutyPaidCents": 0,
+      "usmcaSameConditionUnused": false,
+      "bomUnitsPerExportUnit": 1
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "apparel_substitution",
+  "name": "Apparel Brand — Returns & Surplus Exports (§1313(j)(2) Lesser-Of)",
+  "summary": "Omnichannel apparel & footwear brand exporting seasonal overstock & returned units under TFTEA 8-digit HTSUS substitution. Demonstrates FIFO 8-digit matching across different SKUs and the statutory TFTEA Lesser-Of Unit Value Cap (19 CFR 190.32(b)) on off-price liquidation exports.",
+  "config": {
+    "claimantName": "Harbor & Loom Apparel Group LLC",
+    "importerOfRecordNumber": "82-1940582-00",
+    "drawbackType": "1313j2",
+    "filingDate": "2026-12-01",
+    "usmcaRestrictionEnabled": true
+  },
+  "imports": [
+    {
+      "id": "ap-imp-1",
+      "entryNumber": "D88-4402191-7",
+      "lineNumber": 1,
+      "importDate": "2023-03-11",
+      "htsCode": "6110.20.2079",
+      "skuOrLotId": "COT-SWTR-SS23",
+      "description": "Men's Cotton Knit Crewneck Pullover (Spring Line)",
+      "originCountry": "CN",
+      "qtyImported": 5000,
+      "unitValueCents": 2400,
+      "mfnDutyPaidCents": 1980000,
+      "sec301DutyPaidCents": 900000,
+      "mpfPaidCents": 41568,
+      "sec232DutyPaidCents": 0,
+      "adCvdDutyPaidCents": 0
+    },
+    {
+      "id": "ap-imp-2",
+      "entryNumber": "D88-5190822-3",
+      "lineNumber": 2,
+      "importDate": "2024-01-19",
+      "htsCode": "6203.42.4516",
+      "skuOrLotId": "CHINO-SLIM-24",
+      "description": "Men's Cotton Twill Chinos (Retail Collection)",
+      "originCountry": "VN",
+      "qtyImported": 4000,
+      "unitValueCents": 2800,
+      "mfnDutyPaidCents": 1859200,
+      "sec301DutyPaidCents": 0,
+      "mpfPaidCents": 38797,
+      "sec232DutyPaidCents": 0,
+      "adCvdDutyPaidCents": 0
+    },
+    {
+      "id": "ap-imp-3",
+      "entryNumber": "D88-6021145-9",
+      "lineNumber": 1,
+      "importDate": "2024-09-08",
+      "htsCode": "6404.11.9020",
+      "skuOrLotId": "RUN-PRO-V3",
+      "description": "Athletic Textile-Upper Running Shoes",
+      "originCountry": "CN",
+      "qtyImported": 2500,
+      "unitValueCents": 3600,
+      "mfnDutyPaidCents": 1800000,
+      "sec301DutyPaidCents": 675000,
+      "mpfPaidCents": 31176,
+      "sec232DutyPaidCents": 0,
+      "adCvdDutyPaidCents": 0
+    }
+  ],
+  "exports": [
+    {
+      "id": "ap-exp-1",
+      "aesItn": "X20251104210944",
+      "bolNumber": "CMAU-3310821",
+      "exportDate": "2025-11-04",
+      "htsCode": "6110.20.2069",
+      "skuOrLotId": "COT-SWTR-LIQ",
+      "description": "Cotton Knit Pullovers — Off-Price Export Liquidation",
+      "destCountry": "GB",
+      "qtyExported": 3200,
+      "exportUnitValueCents": 1500,
+      "foreignDutyPaidCents": 0,
+      "usmcaSameConditionUnused": false,
+      "bomUnitsPerExportUnit": 1
+    },
+    {
+      "id": "ap-exp-2",
+      "aesItn": "X20260318554012",
+      "bolNumber": "MSCU-9921045",
+      "exportDate": "2026-03-18",
+      "htsCode": "6203.42.4551",
+      "skuOrLotId": "CHINO-EU-WHL",
+      "description": "Men's Cotton Twill Chinos — EU Wholesale Shipment",
+      "destCountry": "NL",
+      "qtyExported": 2800,
+      "exportUnitValueCents": 3400,
+      "foreignDutyPaidCents": 0,
+      "usmcaSameConditionUnused": false,
+      "bomUnitsPerExportUnit": 1
+    },
+    {
+      "id": "ap-exp-3",
+      "aesItn": "X20260729119204",
+      "bolNumber": "DHL-88401192",
+      "exportDate": "2026-07-29",
+      "htsCode": "6404.11.9050",
+      "skuOrLotId": "RUN-PRO-RET",
+      "description": "Athletic Running Shoes — E-Commerce Surplus Export",
+      "destCountry": "JP",
+      "qtyExported": 1600,
+      "exportUnitValueCents": 2700,
+      "foreignDutyPaidCents": 0,
+      "usmcaSameConditionUnused": false,
+      "bomUnitsPerExportUnit": 1
+    }
+  ]
+}

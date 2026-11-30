@@ -1,0 +1,41 @@
+{
+  "name": "cbp-1313-section301-duty-drawback-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for US CBP TFTEA 19 U.S.C. 1313 Duty Drawback: 99% MFN & Section 301 China tariff refunds across j1/j2/a/b/c, TFTEA 19 CFR 190.32(b) Lesser-Of unit value cap, USMCA 19 CFR 182.44/182.45 CA/MX rules, Section 232 & AD/CVD 0% exclusions, chronological FIFO Form 7501 to AES ITN matcher, 5-year statute tracker, and balanced USD 0.00 Duty Refund Receivable JEs.",
+  "type": "module",
+  "main": "src/engine.mjs",
+  "exports": {
+    ".": "./src/engine.mjs"
+  },
+  "bin": {
+    "drawback": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "duty-drawback",
+    "cbp",
+    "section-301",
+    "tariffs",
+    "customs",
+    "international-trade",
+    "hts",
+    "tftea",
+    "supply-chain",
+    "cli",
+    "local-first",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://drawback.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/cbp-1313-section301-duty-drawback-cli.git"
+  }
+}
