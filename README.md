@@ -5,7 +5,16 @@
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-brightgreen.svg)](package.json)
 [![Tests: 43 Passing](https://img.shields.io/badge/Tests-43%20passing-brightgreen.svg)](test/engine.test.mjs)
 
-A zero-dependency, 100% offline Node.js CLI & ESM library (`drawback`) for US importers, supply chain controllers, trade compliance teams, and customs accountants modeling **US CBP TFTEA `19 U.S.C. §1313` Duty Drawback & Section 301 China Tariff refunds** — with **zero CBP Form 7501 entries, AES ITNs, commercial invoices, or BOM yields ever leaving your machine**:
+A zero-dependency, 100% offline Node.js CLI & ESM library (`drawback`) for US importers, supply chain controllers, trade compliance teams, and customs accountants modeling **US CBP TFTEA `19 U.S.C. §1313` Duty Drawback & Section 301 China Tariff refunds** — with **zero CBP Form 7501 entries, AES ITNs, commercial invoices, or BOM yields ever leaving your machine**.
+
+> **Try it Free in Your Browser (100% Local, Zero Upload):** Reconcile CBP Form 7501 imports against AES exports, model 99% MFN & Section 301 recovery (`§1313(j)(1)/(j)(2)/(a)/(b)/(c)`), check TFTEA Lesser-Of & USMCA `19 CFR 182.44/45` caps, and track 5-year statute deadlines strictly inside browser RAM — zero customs data uploaded. Launch **[DutyDrawbackSheet (`https://drawback.hanzilla.co`)](https://drawback.hanzilla.co)**
+
+> **Need 5-tab CBP Form 7551 Excel workbooks & Audit Pack PDFs for your team?** This CLI is **100% free & MIT-licensed forever**.
+> For importers, trade controllers, and customs brokers wanting browser-local 5-tab CBP Form 7551 `.xlsx` workbooks & zero-watermark Audit Pack PDFs (0 bytes uploaded): **[DutyDrawbackSheet Free Demo](https://drawback.hanzilla.co)** · **[One-Time Pack ($29, 25 exports, No Subscription)](https://buy.stripe.com/bJe28t9Yd5Eh4j25CjgQE0o)** · **[Trade Team & Firm Annual Unlimited ($299/yr, Stripe PDF Invoice)](https://buy.stripe.com/8x29AV8U90jXbLu0hZgQE0p)** · Use code **`HN20`** or **`FIRM20`** at checkout for **20% off**.
+
+**More Local-First Finance Tools:** [All Tools (`tools.hanzilla.co`)](https://tools.hanzilla.co) · [StatementSheet (Bank PDF → Excel)](https://statements.hanzilla.co) · [BookBridge (CSV → QuickBooks `.qbo`)](https://qboconvert.hanzilla.co) · [SuperbillLocal (Zero-PHI Superbills)](https://superbill.hanzilla.co) · [RentRollSheet](https://rentroll.hanzilla.co) · [ASC842Sheet](https://asc842.hanzilla.co) · [CashFlow13Week](https://cashflow13.hanzilla.co) · [CapSheet](https://capsheet.hanzilla.co) · [CostSegSheet](https://costseg.hanzilla.co)
+
+### What It Computes
 
 1. **Full `19 U.S.C. §1313` 99% Statutory Refund Calculator (Integer-Cent Math):** Covers all five core US drawback provisions — **`§1313(j)(1)` Direct Identification Unused** (`19 CFR 190.31`), **`§1313(j)(2)` 8-Digit HTSUS Substitution Unused** (`19 CFR 190.32`), **`§1313(a)` Direct Manufacturing** (`19 CFR 190.21`) with BOM consumption multipliers, **`§1313(b)` Substitution Manufacturing** (`19 CFR 190.22`), and **`§1313(c)` Rejected / Nonconforming Merchandise** (`19 CFR 190.41`).
 2. **Exact Tariff & Fee Eligibility Matrix:** Recovers **99%** of eligible **Column 1 MFN Base Duties** and **Section 301 China Tariffs (`7.5%–25%`)**, includes **Merchandise Processing Fee (MPF)** at `99%` on `§1313(j)` / `(c)` while automatically excluding MPF (`0%`) on manufacturing `§1313(a)/(b)` per `19 CFR 190.3(a)`, and strictly excludes **Section 232 Steel/Aluminum** and **AD/CVD** duties at `0%`.
@@ -13,9 +22,6 @@ A zero-dependency, 100% offline Node.js CLI & ESM library (`drawback`) for US im
 4. **USMCA (`CA`/`MX`) `19 CFR 182.44` Lesser-Of Foreign Duty Cap & `19 CFR 182.45` Exception:** Caps exports to Canada and Mexico at the lesser of US 99% drawback vs. foreign customs duty paid (e.g., `$0.00` on duty-free USMCA shipments), while preserving full `99%` recovery under `19 CFR 182.45` when `§1313(j)(1)` or `§1313(c)` same-condition unused merchandise is documented.
 5. **Chronological FIFO Form 7501 ↔ AES ITN Matcher, 5-Year TFTEA Statute Tracker & Balanced `$0.00` JE:** Sorts import and export lots chronologically, tracks unallocated eligible inventory balances, enforces the 5-year `19 U.S.C. §1313(r)(1)` statutory deadline (`EXPIRED` excluded & forfeited, `CRITICAL <= 90 days` urgent alert, `WARNING <= 180 days`), and generates a balanced **`$0.00` variance** Duty Refund Receivable journal entry (`1240` Receivable vs. `5190`/`5192`/`5194` COGS offsets).
 6. **CI / Compliance Guardrails:** Exit code `2` triggers for automated close or trade-ops pipelines (`--fail-on-expiring`, `--fail-on-expired`, `--fail-on-usmca-cap`) plus structured `--json`, `--csv`, and Markdown output.
-
-> **Prefer an interactive browser-local US CBP `§1313` Duty Drawback Workbench with live Form 7501 / AES CSV import, interactive FIFO allocation & 5-year statute calendar, 5-tab Excel (`.xlsx`) audit workpapers, and PDF refund memos (zero customs data uploaded to any server)?**
-> Use **[DutyDrawbackSheet (`https://drawback.hanzilla.co`)](https://drawback.hanzilla.co)** · Explore the full offline finance toolkit at **[tools.hanzilla.co (`https://tools.hanzilla.co`)](https://tools.hanzilla.co)**.
 
 ## Quickstart
 
